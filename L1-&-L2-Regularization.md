@@ -1,5 +1,4 @@
 Welcome to the Machine-learning wiki!
-# linear regression with gradient decent
 ****
 * import numpy as np  
   import matplotlib.pyplot as plt  
