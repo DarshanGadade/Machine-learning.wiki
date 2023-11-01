@@ -26,7 +26,8 @@ plt.grid(True)
 plt.show()  
 
 "Output"  
-|S.No| |Month|  |E-Commerce Sales ($)|  |Advertising Costs ($)|
+|S.No| Month|  E-Commerce Sales ($)|  Advertising Costs ($)|
+|____|______|______________________|_______________________|
 0    Jan                 10732                   3010
 1    Feb                 18799                   2051
 2    Mar                 17845                   1587
